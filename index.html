@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IEEE SB CEKIDANGOOR</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div id="adminBar" class="admin-bar hidden">
+        <div class="admin-bar-container">
+            <span>Logged in as: <strong id="adminRoleDisplay">None</strong></span>
+            <div class="admin-bar-actions">
+                <button id="saveChangesBtn" class="button admin-save">Save Changes</button>
+                <button id="adminLogoutBtn" class="button admin-logout">Logout</button>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <div class="container">
+           <div class="brand">
+                <div class="logo">IEEE</div>
+                <div>
+                    <p class="eyebrow">IEEE Student Branch</p>
+                    <h1>CE Kidangoor</h1>
+                </div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">HOME</a></li>
+                    <li><a href="#about-us">ABOUT</a></li>
+                    <li><a href="#events">EVENT</a></li>
+                    <li><a href="#excom">EXCOM</a></li>
+                    <li><a href="#contact">CONTACT</a></li>
+                </ul>
+                <button id="openLogin">Login</button>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section id="home" class="banner-container" data-editable-by="chairperson,operations">
+            <div class="container">
+                <div class="left-section">
+                    <span class="eyebrow">Welcome to IEEE SB CE Kidangoor</span>
+                    <h1 class="hero-lead">Empowering students through technology, innovation, and leadership.</h1>
+                    <p>
+                        IEEE Student Branch College of Engineering Kidangoor supports technical growth, community engagement,
+                        workshops, competitions, and research opportunities for future engineers.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="button primary" href="#events">Upcoming Events</a>
+                        <a class="button secondary" href="#contact">Join Us</a>
+                     </div>
+                </div>
+
+                 <div class="right-section">
+                    <div class="container-card">
+                        <p class="card-label">Next Event</p>
+                        <h3>AI Workshop</h3>
+                        <p>Learn practical AI tools, build a mini project, and explore career pathways in machine learning.</p>
+                        <span class="event-meta">June 2026</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about-us" class="section about-section" data-editable-by="operations">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow">About Us</span>
+                    <h2>IEEE Student Branch at CE Kidangoor</h2>
+                </div>
+                <p>
+                    IEEE SB CE Kidangoor is the premier student technology community at College of Engineering Kidangoor.
+                    We provide mentorship, technical workshops, hackathons, industry visits, and networking opportunities for all
+                    engineering students.
+                </p>
+                <div class="feature-grid">
+                    <article class="feature-card">
+                        <h3>Technical Learning</h3>
+                        <p>Hands-on workshops in AI, robotics, embedded systems, web development, and more.</p>
+                    </article>
+                    <article class="feature-card">
+                        <h3>Professional Growth</h3>
+                        <p>Career talks, interview skill sessions, and resume building support.</p>
+                    </article>
+                    <article class="feature-card">
+                        <h3>Community Impact</h3>
+                        <p>Outreach programs, social initiatives, and team-based challenges for real-world problems.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="events" class="section events-section" data-editable-by="chairperson,operations">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow">Events</span>
+                    <h2>Featured Programs</h2>
+                </div>
+                <div class="events-grid">
+                    <article class="event-card">
+                        <div class="event-content">
+                            <h3>AI Workshop</h3>
+                            <p>Learn practical AI tools, build a mini project, and explore career pathways in machine learning.</p>
+                            <span class="event-meta">June 2026</span>
+                        </div>
+                    </article>
+                    <article class="event-card">
+                        <div class="event-content">
+                            <h3>Embedded Systems Bootcamp</h3>
+                            <p>Design and program microcontroller systems for smart applications and real-time solutions.</p>
+                            <span class="event-meta">July 2026</span>
+                        </div>
+                    </article>
+                    <article class="event-card">
+                        <div class="event-content">
+                            <h3>IEEE Day Celebration</h3>
+                            <p>Celebrate technology with talks, quizzes, competitions, and student project showcases.</p>
+                            <span class="event-meta">October 2026</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact-section" data-editable-by="chairperson">
+            <div class="container contact-grid">
+                <div>
+                    <div class="section-heading" style="text-align: left;">
+                        <span class="eyebrow">Get in Touch</span>
+                        <h2>Connect with IEEE SB CE Kidangoor</h2>
+                    </div>
+                    <p style="color: #64748b; margin-top: 20px; line-height: 1.6;">For membership, collaborations, or event inquiries, reach out to our IEEE student branch team.</p>
+                    <ul class="contact-list">
+                        <li><strong>College:</strong> College of Engineering Kidangoor</li>
+                        <li><strong>Email:</strong> ieee.sb@cekidangoor.edu.in</li>
+                        <li><strong>Phone:</strong> +91 12345 67890</li>
+                    </ul>
+                </div>
+                <form class="contact-form">
+                    <label>
+                        Name
+                        <input type="text" placeholder="Your name" required>
+                    </label>
+                    <label>
+                        Email
+                        <input type="email" placeholder="Your email" required>
+                    </label>
+                    <label>
+                        Message
+                        <textarea rows="5" placeholder="Your message" required></textarea>
+                    </label>
+                    <button type="submit" class="button primary">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <section id="excom" class="page-section hidden" data-editable-by="chairperson">
+        <div class="container">
+            <h2>Our Execom</h2>
+            <div class="excom-grid">
+                <article class="excom-card">
+                    <div class="excom-avatar">
+                        <img src="WhatsApp Image 2026-05-25 at 7.21.22 PM.jpeg" alt="Soumya K G">
+                    </div>
+                    <h3>SOUMYA K G</h3>
+                    <h4>Branch Counsellor</h4>
+                    <p class="excom-role">Executive Team</p>
+                    <p class="excom-contact">Contact: +91 12345 67890</p>
+                    <p class="excom-email">Email: soumya.kg@ieee.org</p>
+                    <p>Leads branch activities, student coordination, and club strategy.</p>
+                </article>
+                <article class="excom-card">
+                    <div class="excom-avatar">
+                        <img src="./WhatsApp Image 2026-05-24 at 9.16.32 PM.jpeg" alt="Amil Mether">
+                    </div>
+                    <h3>AMIL METHER</h3>
+                    <h4>Chairperson</h4>
+                    <p class="excom-role">Executive Team</p>
+                    <p class="excom-contact">Contact: +91 12345 67890</p>
+                    <p class="excom-email">Email: amil.mether@ieee.org</p>
+                    <p>Chief executive leader, responsible for overseeing all branch activities, guiding the executive committee.</p>
+                </article>
+                <article class="excom-card">
+                    <div class="excom-avatar">
+                        <img src="WhatsApp Image 2026-05-25 at 7.21.23 PM.jpeg" alt="Nandana Devadas">
+                    </div>
+                    <h3>NANDANA DEVADAS</h3>
+                    <h4>Secretary</h4>
+                    <p class="excom-role">Executive Team</p>
+                    <p class="excom-contact">Contact: +91 12345 67890</p>
+                    <p class="excom-email">Email: nandana.devadas@ieee.org</p>
+                    <p>Manages club communications, maintains member records, and coordinates with other organizations.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="modal" id="loginModal" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+        <div class="modal-card">
+            <button class="modal-close" id="closeLogin" aria-label="Close login form">×</button>
+            <h2 id="loginTitle">Portal Login</h2>
+            <p>Sign in to access specific administrative controls or member resources.</p>
+            <form class="login-form" id="loginForm">
+                <label>
+                    Account Type
+                    <select id="loginRole" class="admin-select" required>
+                        <option value="" disabled selected>Select your role</option>
+                        <option value="operations">Operations Team</option>
+                        <option value="chairperson">Chairperson</option>
+                    </select>
+                </label>
+                <label>
+                    Email
+                    <input type="email" placeholder="you@example.com" required>
+                </label>
+                <label>
+                    Password
+                    <input type="password" placeholder="••••••••" required>
+                </label>
+                <button class="button primary" type="submit">Login</button>
+            </form>
+        </div>
+    </section>
+    
+    <script src="./script.js"></script>
+
+
+    <footer>
+        <p>IEEE Student Branch COLLEGE OF ENGINEERING KIDANGOOR</p>
+        <p> 2026 IEEE Student Branch. All rights reserved.</p>
+    </footer>
+</body>
+</html>
